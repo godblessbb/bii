@@ -12,7 +12,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#0a0a14">
+<meta name="theme-color" content="#efefec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141414" media="(prefers-color-scheme: dark)">
 <title>Rapstar · 曲目</title>
 <meta name="description" content="Rapstar · 04bot · Personal Mix">
 
@@ -34,49 +35,51 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/rapstar/apple-touch-icon.png">
 
 <style>
+  /* 和作品页同一套颜色（AnyBeats 录音页：浅灰底、白卡片、黑描边；系统深色模式换夜场底色） */
+  :root {
+    --page: #efefec; --page-ink: #111111; --page-mute: #8b8b86;
+    --card: #ffffff; --ink: #111111; --mute: #8b8b86; --soft: #ebebe7;
+    --font: "PingFang SC", "HarmonyOS Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", "Source Han Sans SC", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --page: #141414; --page-ink: #f4f4f1; --page-mute: #85857f; color-scheme: dark; }
+  }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html, body {
     min-height: 100%;
     width: 100%;
-    background: #0a0a14;
-    color: #e8e8f0;
-    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    background: var(--page);
+    color: var(--page-ink);
+    font-family: var(--font);
     -webkit-font-smoothing: antialiased;
     -webkit-tap-highlight-color: transparent;
   }
   body {
-    background:
-      radial-gradient(circle at 20% 30%, rgba(99, 102, 241, 0.18) 0%, transparent 45%),
-      radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.15) 0%, transparent 50%),
-      #0a0a14;
     min-height: 100dvh;
     padding: 56px 20px 80px;
   }
 
   .wrap {
-    max-width: 540px;
+    max-width: 560px;
     margin: 0 auto;
   }
 
   .head {
     display: flex;
     flex-direction: column;
-    gap: 8px;
-    margin-bottom: 32px;
+    gap: 6px;
+    margin-bottom: 28px;
   }
   .head .title {
-    font-size: 30px;
-    font-weight: 700;
-    letter-spacing: 0.4px;
-    background: linear-gradient(135deg, #818cf8 0%, #c084fc 50%, #f472b6 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: .02em;
   }
   .head .sub {
     font-size: 13px;
-    color: rgba(232, 232, 240, 0.55);
-    letter-spacing: 0.4px;
+    color: var(--page-mute);
+    letter-spacing: .02em;
   }
 
   .list {
@@ -88,67 +91,42 @@
   .song {
     display: flex;
     align-items: center;
-    gap: 16px;
-    padding: 14px 16px;
-    border-radius: 16px;
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.05);
+    gap: 14px;
+    padding: 12px 16px 12px 12px;
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--ink);
+    border: 2px solid var(--ink);
     text-decoration: none;
-    color: inherit;
-    transition: background 0.18s, border-color 0.18s, transform 0.1s;
+    transition: transform 0.1s, box-shadow 0.18s;
     cursor: pointer;
   }
-  .song:hover {
-    background: rgba(255, 255, 255, 0.06);
-    border-color: rgba(255, 255, 255, 0.10);
-  }
+  .song:hover { box-shadow: 0 8px 24px rgba(0, 0, 0, .10); }
   .song:active { transform: scale(0.985); }
+  .song:focus-visible { outline: 3px solid var(--page-mute); outline-offset: 2px; }
 
-  .song .cover {
-    width: 56px;
-    height: 56px;
+  .song .play-mark {
+    width: 44px;
+    height: 44px;
     flex-shrink: 0;
+    display: grid;
+    place-items: center;
     border-radius: 50%;
-    background:
-      conic-gradient(from 0deg,
-        #6366f1, #8b5cf6, #ec4899, #f59e0b, #6366f1);
-    position: relative;
-    box-shadow:
-      0 6px 16px -4px rgba(99, 102, 241, 0.5),
-      0 0 0 1px rgba(255,255,255,0.06);
+    background: var(--ink);
+    color: #fff;
   }
-  .song .cover::before {
-    content: '';
-    position: absolute;
-    inset: 5px;
-    border-radius: 50%;
-    background:
-      radial-gradient(circle at 35% 35%, #1a1a2e 0%, #0a0a14 100%);
-  }
-  .song .cover::after {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: #0a0a14;
-    box-shadow: 0 0 0 2px rgba(255,255,255,0.18);
-  }
+  .song .play-mark svg { width: 18px; height: 18px; }
 
   .song .info {
     flex: 1;
     min-width: 0;
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 2px;
   }
   .song .info .name {
     font-size: 15px;
-    font-weight: 600;
-    letter-spacing: 0.2px;
+    font-weight: 800;
     /* Allow up to 2 lines so longer cover titles stay readable on mobile */
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -158,33 +136,13 @@
   }
   .song .info .artist {
     font-size: 12px;
-    color: rgba(232, 232, 240, 0.5);
-    letter-spacing: 0.4px;
+    color: var(--mute);
   }
-
-  .song .play-mark {
-    width: 36px;
-    height: 36px;
-    flex-shrink: 0;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: linear-gradient(135deg, rgba(99, 102, 241, 0.2) 0%, rgba(139, 92, 246, 0.2) 100%);
-    color: rgba(232, 232, 240, 0.85);
-    transition: background 0.18s, color 0.18s, transform 0.18s;
-  }
-  .song:hover .play-mark {
-    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-    color: #fff;
-    transform: scale(1.06);
-  }
-  .song .play-mark svg { width: 14px; height: 14px; }
 
   .empty {
     text-align: center;
     padding: 60px 20px;
-    color: rgba(232, 232, 240, 0.4);
+    color: var(--page-mute);
     font-size: 14px;
   }
 
@@ -192,16 +150,15 @@
     margin-top: 48px;
     text-align: center;
     font-size: 11px;
-    color: rgba(232, 232, 240, 0.3);
+    color: var(--page-mute);
     letter-spacing: 0.5px;
   }
 
   @media (max-width: 480px) {
     body { padding: 40px 16px 60px; }
-    .head .title { font-size: 26px; }
-    .song { padding: 12px 14px; gap: 12px; }
-    .song .cover { width: 48px; height: 48px; }
-    .song .play-mark { width: 32px; height: 32px; }
+    .head .title { font-size: 28px; }
+    .song { gap: 12px; padding: 10px 14px 10px 10px; }
+    .song .play-mark { width: 40px; height: 40px; }
   }
 </style>
 </head>
@@ -217,7 +174,7 @@
 
 <script>
   // Manifest-driven — do NOT hand-edit. Re-generate via scripts/rapstar_publish.py regen
-  const TRACKS = [{"id": "payphone-cover", "name": "Payphone (Wiz Khalifa Verse Cover)", "artist": "04bot · Personal Mix", "url": "payphone-cover.html"}, {"id": "baby-cover", "name": "Baby Cover", "artist": "04bot · Personal Mix", "url": "baby-cover.html"}];
+  const TRACKS = [{"id": "xiaoxiong-sayyes", "name": "关于小熊 × Say Yes", "artist": "04bot · Personal Mix", "url": "xiaoxiong-sayyes.html"}, {"id": "payphone-cover", "name": "Payphone (Wiz Khalifa Verse Cover)", "artist": "04bot · Personal Mix", "url": "payphone-cover.html"}, {"id": "baby-cover", "name": "Baby Cover", "artist": "04bot · Personal Mix", "url": "baby-cover.html"}];
 
   const list = document.getElementById('list');
   if (!TRACKS.length) {
@@ -225,13 +182,12 @@
   } else {
     list.innerHTML = TRACKS.map(t => `
       <a class="song" href="${t.url}" data-id="${t.id}" onclick="gtag('event','song_open',{event_category:'rapstar',song_slug:'${t.id}',song_title:'${(t.name||'').replace(/'/g,"\\'")}'})">
-        <div class="cover" aria-hidden="true"></div>
+        <div class="play-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+        </div>
         <div class="info">
           <div class="name">${t.name}</div>
           <div class="artist">${t.artist}</div>
-        </div>
-        <div class="play-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
         </div>
       </a>
     `).join('');

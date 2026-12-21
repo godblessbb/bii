@@ -1,0 +1,1416 @@
+[
+ {
+  "line": "Man, fuck that shit",
+  "words": [
+   {
+    "text": "Man,",
+    "start": 2.9,
+    "end": 3.38,
+    "src": "asr",
+    "start0": 2.9,
+    "onset_dt": -0.071
+   },
+   {
+    "text": "fuck",
+    "start": 3.519,
+    "end": 3.66,
+    "src": "asr",
+    "start0": 3.56,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "that",
+    "start": 3.66,
+    "end": 3.94,
+    "src": "asr~this",
+    "start0": 3.66,
+    "onset_dt": 0.129
+   },
+   {
+    "text": "shit",
+    "start": 3.94,
+    "end": 4.32,
+    "src": "asr",
+    "start0": 3.94,
+    "onset_dt": 0.15
+   }
+  ]
+ },
+ {
+  "line": "I'll be out spending all this money",
+  "words": [
+   {
+    "text": "I'll",
+    "start": 4.5,
+    "end": 4.698,
+    "src": "interp:I've been outspending",
+    "start0": 4.5,
+    "onset_dt": 0.095
+   },
+   {
+    "text": "be",
+    "start": 4.698,
+    "end": 4.795,
+    "src": "interp:I've been outspending",
+    "start0": 4.698,
+    "onset_dt": 0.096
+   },
+   {
+    "text": "out",
+    "start": 4.795,
+    "end": 4.945,
+    "src": "interp:I've been outspending",
+    "start0": 4.796,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "spending",
+    "start": 4.945,
+    "end": 5.335,
+    "src": "interp:I've been outspending",
+    "start0": 4.945,
+    "onset_dt": -0.151
+   },
+   {
+    "text": "all",
+    "start": 5.335,
+    "end": 5.62,
+    "src": "asr",
+    "start0": 5.34,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "this",
+    "start": 5.644,
+    "end": 5.704,
+    "src": "asr~the",
+    "start0": 5.62,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "money",
+    "start": 5.72,
+    "end": 5.88,
+    "src": "asr",
+    "start0": 5.7,
+    "onset_dt": -0.0
+   }
+  ]
+ },
+ {
+  "line": "While you sitting 'round wondering",
+  "words": [
+   {
+    "text": "While",
+    "start": 5.88,
+    "end": 6.07,
+    "src": "interp:I've seen around,",
+    "start0": 5.88,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "you",
+    "start": 6.07,
+    "end": 6.185,
+    "src": "interp:I've seen around,",
+    "start0": 6.07,
+    "onset_dt": 0.175
+   },
+   {
+    "text": "sitting",
+    "start": 6.245,
+    "end": 6.451,
+    "src": "interp:I've seen around,",
+    "start0": 6.185,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "'round",
+    "start": 6.451,
+    "end": 6.68,
+    "src": "interp:I've seen around,",
+    "start0": 6.451,
+    "onset_dt": 0.084
+   },
+   {
+    "text": "wondering",
+    "start": 6.785,
+    "end": 7.02,
+    "src": "asr",
+    "start0": 6.82,
+    "onset_dt": -0.0
+   }
+  ]
+ },
+ {
+  "line": "Why it wasn't you who came up from nothing",
+  "words": [
+   {
+    "text": "Why",
+    "start": 7.02,
+    "end": 7.36,
+    "src": "asr",
+    "start0": 7.02,
+    "onset_dt": -0.08
+   },
+   {
+    "text": "it",
+    "start": 7.36,
+    "end": 7.5,
+    "src": "asr",
+    "start0": 7.36,
+    "onset_dt": 0.244
+   },
+   {
+    "text": "wasn't",
+    "start": 7.5,
+    "end": 7.604,
+    "src": "asr~was",
+    "start0": 7.5,
+    "onset_dt": 0.104
+   },
+   {
+    "text": "you",
+    "start": 7.604,
+    "end": 7.84,
+    "src": "asr",
+    "start0": 7.62,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "who",
+    "start": 7.84,
+    "end": 8.02,
+    "src": "asr",
+    "start0": 7.84,
+    "onset_dt": 0.099
+   },
+   {
+    "text": "came",
+    "start": 8.059,
+    "end": 8.14,
+    "src": "asr",
+    "start0": 8.02,
+    "onset_dt": 0.001
+   },
+   {
+    "text": "up",
+    "start": 8.159,
+    "end": 8.28,
+    "src": "asr",
+    "start0": 8.14,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "from",
+    "start": 8.309,
+    "end": 8.4,
+    "src": "asr~for",
+    "start0": 8.28,
+    "onset_dt": 0.001
+   },
+   {
+    "text": "nothing",
+    "start": 8.415,
+    "end": 8.58,
+    "src": "asr~9",
+    "start0": 8.4,
+    "onset_dt": -0.0
+   }
+  ]
+ },
+ {
+  "line": "Made it from the bottom",
+  "words": [
+   {
+    "text": "Made",
+    "start": 8.58,
+    "end": 9.1,
+    "src": "asr",
+    "start0": 8.58,
+    "onset_dt": -0.165
+   },
+   {
+    "text": "it",
+    "start": 9.114,
+    "end": 9.22,
+    "src": "asr",
+    "start0": 9.1,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "from",
+    "start": 9.235,
+    "end": 9.34,
+    "src": "asr",
+    "start0": 9.22,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "the",
+    "start": 9.384,
+    "end": 9.48,
+    "src": "asr",
+    "start0": 9.34,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "bottom",
+    "start": 9.505,
+    "end": 9.68,
+    "src": "asr",
+    "start0": 9.48,
+    "onset_dt": -0.001
+   }
+  ]
+ },
+ {
+  "line": "Now when you see me I'm stunning",
+  "words": [
+   {
+    "text": "Now",
+    "start": 9.784,
+    "end": 9.96,
+    "src": "asr",
+    "start0": 9.82,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "when",
+    "start": 9.96,
+    "end": 10.02,
+    "src": "gap",
+    "start0": 9.96,
+    "onset_dt": -0.176
+   },
+   {
+    "text": "you",
+    "start": 9.96,
+    "end": 10.08,
+    "src": "asr",
+    "start0": 9.96,
+    "onset_dt": -0.176
+   },
+   {
+    "text": "see",
+    "start": 10.08,
+    "end": 10.255,
+    "src": "asr",
+    "start0": 10.08,
+    "onset_dt": 0.175
+   },
+   {
+    "text": "me",
+    "start": 10.255,
+    "end": 10.38,
+    "src": "asr",
+    "start0": 10.28,
+    "onset_dt": -0.001
+   },
+   {
+    "text": "I'm",
+    "start": 10.38,
+    "end": 10.56,
+    "src": "asr~as",
+    "start0": 10.38,
+    "onset_dt": -0.126
+   },
+   {
+    "text": "stunning",
+    "start": 10.579,
+    "end": 10.74,
+    "src": "asr~I",
+    "start0": 10.56,
+    "onset_dt": 0.0
+   }
+  ]
+ },
+ {
+  "line": "And all of my cars start with a push of a button",
+  "words": [
+   {
+    "text": "And",
+    "start": 10.74,
+    "end": 11.3,
+    "src": "asr~ain't,",
+    "start0": 10.74,
+    "onset_dt": -0.161
+   },
+   {
+    "text": "all",
+    "start": 11.305,
+    "end": 11.38,
+    "src": "asr~I",
+    "start0": 11.32,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "of",
+    "start": 11.38,
+    "end": 11.56,
+    "src": "asr~know",
+    "start0": 11.38,
+    "onset_dt": 0.074
+   },
+   {
+    "text": "my",
+    "start": 11.56,
+    "end": 11.665,
+    "src": "asr~it",
+    "start0": 11.56,
+    "onset_dt": 0.104
+   },
+   {
+    "text": "cars",
+    "start": 11.665,
+    "end": 11.76,
+    "src": "asr~may",
+    "start0": 11.68,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "start",
+    "start": 11.76,
+    "end": 11.94,
+    "src": "asr~cause",
+    "start0": 11.76,
+    "onset_dt": 0.075
+   },
+   {
+    "text": "with",
+    "start": 11.964,
+    "end": 12.1,
+    "src": "asr~I",
+    "start0": 11.94,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "a",
+    "start": 12.1,
+    "end": 12.24,
+    "src": "asr~was",
+    "start0": 12.1,
+    "onset_dt": -0.136
+   },
+   {
+    "text": "push",
+    "start": 12.259,
+    "end": 12.4,
+    "src": "asr~up",
+    "start0": 12.24,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "of",
+    "start": 12.4,
+    "end": 12.5,
+    "src": "asr~for",
+    "start0": 12.4,
+    "onset_dt": 0.114
+   },
+   {
+    "text": "a",
+    "start": 12.514,
+    "end": 12.68,
+    "src": "asr~sure",
+    "start0": 12.5,
+    "onset_dt": 0.001
+   },
+   {
+    "text": "button",
+    "start": 12.68,
+    "end": 12.96,
+    "src": "asr~buying",
+    "start0": 12.68,
+    "onset_dt": 0.11
+   }
+  ]
+ },
+ {
+  "line": "Telling me the chances I blew up",
+  "words": [
+   {
+    "text": "Telling",
+    "start": 12.96,
+    "end": 13.58,
+    "src": "asr",
+    "start0": 12.96,
+    "onset_dt": -0.131
+   },
+   {
+    "text": "me",
+    "start": 13.58,
+    "end": 13.7,
+    "src": "asr",
+    "start0": 13.58,
+    "onset_dt": -0.251
+   },
+   {
+    "text": "the",
+    "start": 14.0,
+    "end": 14.22,
+    "src": "asr",
+    "start0": 14.0,
+    "onset_dt": -0.12
+   },
+   {
+    "text": "chances",
+    "start": 14.22,
+    "end": 14.48,
+    "src": "asr~blue,",
+    "start0": 14.22,
+    "onset_dt": -0.096
+   },
+   {
+    "text": "I",
+    "start": 14.54,
+    "end": 14.66,
+    "src": "asr",
+    "start0": 14.54,
+    "onset_dt": 0.13
+   },
+   {
+    "text": "blew",
+    "start": 14.669,
+    "end": 14.825,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 14.66,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "up",
+    "start": 14.829,
+    "end": 14.907,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 14.825,
+    "onset_dt": 0.0
+   }
+  ]
+ },
+ {
+  "line": "Or whatever you call it",
+  "words": [
+   {
+    "text": "Or",
+    "start": 14.907,
+    "end": 14.975,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 14.907,
+    "onset_dt": 0.068
+   },
+   {
+    "text": "whatever",
+    "start": 14.975,
+    "end": 15.28,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 14.99,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "you",
+    "start": 15.28,
+    "end": 15.443,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 15.319,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "call",
+    "start": 15.443,
+    "end": 15.608,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 15.443,
+    "onset_dt": 0.077
+   },
+   {
+    "text": "it",
+    "start": 15.608,
+    "end": 15.69,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 15.608,
+    "onset_dt": -0.088
+   }
+  ]
+ },
+ {
+  "line": "Switched the number to my phone",
+  "words": [
+   {
+    "text": "Switched",
+    "start": 15.69,
+    "end": 16.02,
+    "src": "interp:bought every ukulele, 3 is",
+    "start0": 15.69,
+    "onset_dt": 0.11
+   },
+   {
+    "text": "the",
+    "start": 16.02,
+    "end": 16.08,
+    "src": "asr",
+    "start0": 16.02,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "number",
+    "start": 16.09,
+    "end": 16.239,
+    "src": "asr",
+    "start0": 16.08,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "to",
+    "start": 16.239,
+    "end": 16.4,
+    "src": "asr",
+    "start0": 16.24,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "my",
+    "start": 16.45,
+    "end": 16.54,
+    "src": "asr",
+    "start0": 16.4,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "phone",
+    "start": 16.54,
+    "end": 16.72,
+    "src": "asr~4,",
+    "start0": 16.54,
+    "onset_dt": -0.09
+   }
+  ]
+ },
+ {
+  "line": "So you never could call it",
+  "words": [
+   {
+    "text": "So",
+    "start": 16.805,
+    "end": 16.865,
+    "src": "asr",
+    "start0": 16.8,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "you",
+    "start": 16.805,
+    "end": 16.96,
+    "src": "asr",
+    "start0": 16.86,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "never",
+    "start": 17.0,
+    "end": 17.134,
+    "src": "asr",
+    "start0": 16.96,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "could",
+    "start": 17.134,
+    "end": 17.309,
+    "src": "asr",
+    "start0": 17.14,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "call",
+    "start": 17.309,
+    "end": 17.579,
+    "src": "asr",
+    "start0": 17.36,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "it",
+    "start": 17.579,
+    "end": 17.7,
+    "src": "asr",
+    "start0": 17.58,
+    "onset_dt": 0.0
+   }
+  ]
+ },
+ {
+  "line": "Don't need my name on my show",
+  "words": [
+   {
+    "text": "Don't",
+    "start": 17.7,
+    "end": 17.98,
+    "src": "asr",
+    "start0": 17.7,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "need",
+    "start": 17.98,
+    "end": 18.08,
+    "src": "asr",
+    "start0": 17.98,
+    "onset_dt": -0.101
+   },
+   {
+    "text": "my",
+    "start": 18.11,
+    "end": 18.2,
+    "src": "asr",
+    "start0": 18.08,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "name",
+    "start": 18.244,
+    "end": 18.42,
+    "src": "asr",
+    "start0": 18.2,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "on",
+    "start": 18.505,
+    "end": 18.64,
+    "src": "asr~I'm",
+    "start0": 18.54,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "my",
+    "start": 18.64,
+    "end": 18.7,
+    "src": "asr~a",
+    "start0": 18.64,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "show",
+    "start": 18.7,
+    "end": 18.88,
+    "src": "asr~sure",
+    "start0": 18.7,
+    "onset_dt": -0.06
+   }
+  ]
+ },
+ {
+  "line": "You can tell it I'm ballin'",
+  "words": [
+   {
+    "text": "You",
+    "start": 18.88,
+    "end": 19.02,
+    "src": "asr",
+    "start0": 18.88,
+    "onset_dt": -0.066
+   },
+   {
+    "text": "can",
+    "start": 19.055,
+    "end": 19.12,
+    "src": "asr",
+    "start0": 19.02,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "tell",
+    "start": 19.12,
+    "end": 19.28,
+    "src": "asr",
+    "start0": 19.12,
+    "onset_dt": -0.066
+   },
+   {
+    "text": "it",
+    "start": 19.329,
+    "end": 19.389,
+    "src": "gap",
+    "start0": 19.28,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "I'm",
+    "start": 19.329,
+    "end": 19.48,
+    "src": "asr",
+    "start0": 19.28,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "ballin'",
+    "start": 19.48,
+    "end": 19.86,
+    "src": "asr",
+    "start0": 19.48,
+    "onset_dt": 0.064
+   }
+  ]
+ },
+ {
+  "line": "Swish, what a shame could have got picked",
+  "words": [
+   {
+    "text": "Swish,",
+    "start": 20.204,
+    "end": 20.58,
+    "src": "asr~3's",
+    "start0": 20.26,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "what",
+    "start": 20.58,
+    "end": 20.78,
+    "src": "asr~was",
+    "start0": 20.58,
+    "onset_dt": 0.09
+   },
+   {
+    "text": "a",
+    "start": 20.78,
+    "end": 20.94,
+    "src": "asr~the",
+    "start0": 20.78,
+    "onset_dt": -0.111
+   },
+   {
+    "text": "shame",
+    "start": 20.98,
+    "end": 21.12,
+    "src": "asr~same",
+    "start0": 20.94,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "could",
+    "start": 21.12,
+    "end": 21.34,
+    "src": "asr~cause",
+    "start0": 21.12,
+    "onset_dt": 0.119
+   },
+   {
+    "text": "have",
+    "start": 21.399,
+    "end": 21.5,
+    "src": "asr~the",
+    "start0": 21.34,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "got",
+    "start": 21.52,
+    "end": 21.76,
+    "src": "asr~top",
+    "start0": 21.5,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "picked",
+    "start": 21.76,
+    "end": 22.02,
+    "src": "asr~pick,",
+    "start0": 21.76,
+    "onset_dt": 0.064
+   }
+  ]
+ },
+ {
+  "line": "Had a really good game but you missed your last shot",
+  "words": [
+   {
+    "text": "Had",
+    "start": 22.26,
+    "end": 22.46,
+    "src": "asr",
+    "start0": 22.26,
+    "onset_dt": 0.079
+   },
+   {
+    "text": "a",
+    "start": 22.48,
+    "end": 22.62,
+    "src": "asr",
+    "start0": 22.46,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "really",
+    "start": 22.62,
+    "end": 22.739,
+    "src": "asr",
+    "start0": 22.62,
+    "onset_dt": 0.119
+   },
+   {
+    "text": "good",
+    "start": 22.739,
+    "end": 23.04,
+    "src": "asr",
+    "start0": 22.76,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "game",
+    "start": 23.04,
+    "end": 23.34,
+    "src": "asr",
+    "start0": 23.04,
+    "onset_dt": -0.116
+   },
+   {
+    "text": "but",
+    "start": 23.419,
+    "end": 23.5,
+    "src": "asr",
+    "start0": 23.4,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "you",
+    "start": 23.5,
+    "end": 23.66,
+    "src": "asr",
+    "start0": 23.5,
+    "onset_dt": -0.081
+   },
+   {
+    "text": "missed",
+    "start": 23.7,
+    "end": 23.84,
+    "src": "asr",
+    "start0": 23.66,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "your",
+    "start": 23.855,
+    "end": 23.959,
+    "src": "asr~the",
+    "start0": 23.84,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "last",
+    "start": 23.959,
+    "end": 24.12,
+    "src": "asr",
+    "start0": 23.96,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "shot",
+    "start": 24.12,
+    "end": 24.4,
+    "src": "asr",
+    "start0": 24.12,
+    "onset_dt": 0.119
+   }
+  ]
+ },
+ {
+  "line": "So you talk about who you see at the top",
+  "words": [
+   {
+    "text": "So",
+    "start": 24.4,
+    "end": 24.62,
+    "src": "asr",
+    "start0": 24.4,
+    "onset_dt": 0.125
+   },
+   {
+    "text": "you",
+    "start": 24.62,
+    "end": 24.74,
+    "src": "asr",
+    "start0": 24.62,
+    "onset_dt": -0.096
+   },
+   {
+    "text": "talk",
+    "start": 24.765,
+    "end": 24.86,
+    "src": "asr",
+    "start0": 24.74,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "about",
+    "start": 24.86,
+    "end": 25.14,
+    "src": "asr",
+    "start0": 24.86,
+    "onset_dt": 0.095
+   },
+   {
+    "text": "who",
+    "start": 25.14,
+    "end": 25.32,
+    "src": "asr",
+    "start0": 25.14,
+    "onset_dt": -0.091
+   },
+   {
+    "text": "you",
+    "start": 25.32,
+    "end": 25.44,
+    "src": "asr",
+    "start0": 25.32,
+    "onset_dt": -0.066
+   },
+   {
+    "text": "see",
+    "start": 25.44,
+    "end": 25.555,
+    "src": "asr",
+    "start0": 25.44,
+    "onset_dt": 0.064
+   },
+   {
+    "text": "at",
+    "start": 25.555,
+    "end": 25.72,
+    "src": "asr~as",
+    "start0": 25.58,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "the",
+    "start": 25.72,
+    "end": 25.82,
+    "src": "asr",
+    "start0": 25.72,
+    "onset_dt": 0.14
+   },
+   {
+    "text": "top",
+    "start": 25.86,
+    "end": 26.02,
+    "src": "asr",
+    "start0": 25.82,
+    "onset_dt": -0.0
+   }
+  ]
+ },
+ {
+  "line": "Or what you could have saw",
+  "words": [
+   {
+    "text": "Or",
+    "start": 26.285,
+    "end": 26.4,
+    "src": "asr",
+    "start0": 26.32,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "what",
+    "start": 26.4,
+    "end": 26.54,
+    "src": "asr",
+    "start0": 26.4,
+    "onset_dt": -0.115
+   },
+   {
+    "text": "you",
+    "start": 26.57,
+    "end": 26.64,
+    "src": "asr",
+    "start0": 26.54,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "could",
+    "start": 26.695,
+    "end": 26.78,
+    "src": "asr",
+    "start0": 26.64,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "have",
+    "start": 26.814,
+    "end": 26.96,
+    "src": "asr~or",
+    "start0": 26.78,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "saw",
+    "start": 26.97,
+    "end": 27.1,
+    "src": "asr",
+    "start0": 26.96,
+    "onset_dt": -0.0
+   }
+  ]
+ },
+ {
+  "line": "But sad to say it's over for",
+  "words": [
+   {
+    "text": "But",
+    "start": 27.209,
+    "end": 27.32,
+    "src": "asr",
+    "start0": 27.22,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "sad",
+    "start": 27.38,
+    "end": 27.44,
+    "src": "interp:yeah,",
+    "start0": 27.32,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "to",
+    "start": 27.43,
+    "end": 27.56,
+    "src": "interp:yeah,",
+    "start0": 27.464,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "say",
+    "start": 27.704,
+    "end": 27.82,
+    "src": "asr",
+    "start0": 27.7,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "it's",
+    "start": 27.82,
+    "end": 28.119,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 27.82,
+    "onset_dt": -0.116
+   },
+   {
+    "text": "over",
+    "start": 28.119,
+    "end": 28.419,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 28.119,
+    "onset_dt": -0.119
+   },
+   {
+    "text": "for",
+    "start": 28.419,
+    "end": 28.605,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 28.419,
+    "onset_dt": -0.085
+   }
+  ]
+ },
+ {
+  "line": "Phantom pulled up valet open doors",
+  "words": [
+   {
+    "text": "Phantom",
+    "start": 28.605,
+    "end": 29.154,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 28.643,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "pulled",
+    "start": 29.154,
+    "end": 29.616,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 29.167,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "up",
+    "start": 29.616,
+    "end": 29.72,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 29.616,
+    "onset_dt": 0.104
+   },
+   {
+    "text": "valet",
+    "start": 29.72,
+    "end": 30.14,
+    "src": "interp:it so far Find a blue love and lay",
+    "start0": 29.766,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "open",
+    "start": 30.14,
+    "end": 30.395,
+    "src": "asr",
+    "start0": 30.14,
+    "onset_dt": 0.104
+   },
+   {
+    "text": "doors",
+    "start": 30.395,
+    "end": 30.8,
+    "src": "asr",
+    "start0": 30.44,
+    "onset_dt": -0.0
+   }
+  ]
+ },
+ {
+  "line": "Wiz like go away, got what you was looking for",
+  "words": [
+   {
+    "text": "Wiz",
+    "start": 30.8,
+    "end": 31.057,
+    "src": "interp:Where should I",
+    "start0": 30.8,
+    "onset_dt": -0.245
+   },
+   {
+    "text": "like",
+    "start": 31.064,
+    "end": 31.4,
+    "src": "interp:Where should I",
+    "start0": 31.057,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "go",
+    "start": 31.4,
+    "end": 31.54,
+    "src": "asr",
+    "start0": 31.4,
+    "onset_dt": -0.066
+   },
+   {
+    "text": "away,",
+    "start": 31.64,
+    "end": 31.875,
+    "src": "interp:Where should I go?",
+    "start0": 31.68,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "got",
+    "start": 31.875,
+    "end": 32.0,
+    "src": "interp:Where should I go?",
+    "start0": 31.88,
+    "onset_dt": -0.0
+   },
+   {
+    "text": "what",
+    "start": 32.174,
+    "end": 32.234,
+    "src": "asr",
+    "start0": 32.12,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "you",
+    "start": 32.174,
+    "end": 32.24,
+    "src": "asr~should",
+    "start0": 32.12,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "was",
+    "start": 32.24,
+    "end": 32.409,
+    "src": "asr~we",
+    "start0": 32.24,
+    "onset_dt": -0.066
+   },
+   {
+    "text": "looking",
+    "start": 32.409,
+    "end": 32.594,
+    "src": "asr~keep",
+    "start0": 32.44,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "for",
+    "start": 32.594,
+    "end": 32.92,
+    "src": "asr",
+    "start0": 32.62,
+    "onset_dt": 0.0
+   }
+  ]
+ },
+ {
+  "line": "Now it's me who they want",
+  "words": [
+   {
+    "text": "Now",
+    "start": 33.18,
+    "end": 33.36,
+    "src": "asr",
+    "start0": 33.18,
+    "onset_dt": 0.064
+   },
+   {
+    "text": "it's",
+    "start": 33.36,
+    "end": 33.5,
+    "src": "asr",
+    "start0": 33.36,
+    "onset_dt": -0.116
+   },
+   {
+    "text": "me",
+    "start": 33.549,
+    "end": 33.64,
+    "src": "asr",
+    "start0": 33.5,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "who",
+    "start": 33.64,
+    "end": 33.884,
+    "src": "asr~who's",
+    "start0": 33.64,
+    "onset_dt": -0.091
+   },
+   {
+    "text": "they",
+    "start": 33.884,
+    "end": 33.944,
+    "src": "asr~the",
+    "start0": 33.9,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "want",
+    "start": 33.884,
+    "end": 34.14,
+    "src": "asr~one",
+    "start0": 33.94,
+    "onset_dt": 0.0
+   }
+  ]
+ },
+ {
+  "line": "So you can go and take that little piece of shit with you",
+  "words": [
+   {
+    "text": "So",
+    "start": 34.14,
+    "end": 34.249,
+    "src": "asr",
+    "start0": 34.14,
+    "onset_dt": 0.109
+   },
+   {
+    "text": "you",
+    "start": 34.249,
+    "end": 34.38,
+    "src": "asr",
+    "start0": 34.3,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "can",
+    "start": 34.404,
+    "end": 34.48,
+    "src": "asr",
+    "start0": 34.38,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "go",
+    "start": 34.48,
+    "end": 34.7,
+    "src": "asr",
+    "start0": 34.48,
+    "onset_dt": -0.075
+   },
+   {
+    "text": "and",
+    "start": 34.7,
+    "end": 34.76,
+    "src": "gap",
+    "start0": 34.7,
+    "onset_dt": -0.126
+   },
+   {
+    "text": "take",
+    "start": 34.7,
+    "end": 34.96,
+    "src": "asr",
+    "start0": 34.7,
+    "onset_dt": -0.126
+   },
+   {
+    "text": "that",
+    "start": 35.009,
+    "end": 35.124,
+    "src": "interp:a look Peace, share",
+    "start0": 34.96,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "little",
+    "start": 35.124,
+    "end": 35.37,
+    "src": "interp:a look Peace, share",
+    "start0": 35.124,
+    "onset_dt": -0.115
+   },
+   {
+    "text": "piece",
+    "start": 35.37,
+    "end": 35.574,
+    "src": "interp:a look Peace, share",
+    "start0": 35.37,
+    "onset_dt": 0.329
+   },
+   {
+    "text": "of",
+    "start": 35.574,
+    "end": 35.656,
+    "src": "interp:a look Peace, share",
+    "start0": 35.574,
+    "onset_dt": 0.125
+   },
+   {
+    "text": "shit",
+    "start": 35.699,
+    "end": 35.82,
+    "src": "interp:a look Peace, share",
+    "start0": 35.656,
+    "onset_dt": 0.0
+   },
+   {
+    "text": "with",
+    "start": 35.82,
+    "end": 36.02,
+    "src": "asr",
+    "start0": 35.82,
+    "onset_dt": -0.121
+   },
+   {
+    "text": "you",
+    "start": 36.079,
+    "end": 36.26,
+    "src": "asr",
+    "start0": 36.02,
+    "onset_dt": 0.0
+   }
+  ]
+ }
+]

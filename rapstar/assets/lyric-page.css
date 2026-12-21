@@ -1,0 +1,228 @@
+/* Rapstar 作品页：逐字歌词（瀑布流）+ 极简播放条。三首歌共用这一份（每首只换 head 信息和歌词 JSON）。
+ * 视觉照 AnyBeats 录音页的歌词区（LyricsView / App.css 第 4 节 / lyricsBeatGroups.css）：
+ *   浅灰页面底、歌词直接放在页面上（不加卡片），不用透明度，颜色就是字本身的状态色——唱过的字黑、没唱到的浅灰、正在唱的字从左往右填黑；
+ *   当前行在正中（大字粗体），上面唱过的行小字、下面没唱到的行中字；换行时整列往上滑。
+ *   白底黑描边的胶囊播放条浮在底部，只有播放键、歌名、进度和时间。
+ * 系统是深色模式时换成 AnyBeats 的夜场配色（只换页面底色和歌词字色，白色控件照旧）。字体用系统字体，不外链任何资源。
+ * 尺寸：桌面 1280×800、手机 390×844（≤ 600px 走手机布局）、手机横屏（高 ≤ 500px 走紧凑布局）。 */
+
+:root {
+  --page: #efefec;
+  --page-ink: #111111;
+  --page-mute: #8b8b86;
+  --lit: #111111;   /* 唱过的字 */
+  --dim: #bdbdb7;   /* 还没唱到的字 */
+  --card: #ffffff;
+  --ink: #111111;
+  --mute: #8b8b86;
+  --soft: #ebebe7;
+  --hover: rgba(0, 0, 0, .045);
+  --count: rgba(0, 0, 0, .14);
+  --font: "PingFang SC", "HarmonyOS Sans SC", "Noto Sans CJK SC", "Microsoft YaHei", "Source Han Sans SC", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #141414;
+    --page-ink: #f4f4f1;
+    --page-mute: #85857f;
+    --lit: #fbfbf8;
+    --dim: #4a4a47;
+    --hover: rgba(255, 255, 255, .05);
+    --count: rgba(255, 255, 255, .16);
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* 不写 height:100% / overflow:hidden：屏幕很矮时（手机横屏）页面照样能长高、能滚，控件始终够得着 */
+html, body { width: 100%; }
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: var(--page);
+  color: var(--page-ink);
+  font-family: var(--font);
+  font-size: 13px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+
+/* ---------- 顶栏：左边返回，中间歌名 ---------- */
+.top { position: relative; flex: none; padding: 24px 84px 0; min-height: 70px; text-align: center; }
+.round {
+  position: absolute; left: 32px; top: 24px;
+  width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--card); color: var(--ink); border: 2px solid var(--ink);
+  text-decoration: none; z-index: 10; transition: transform .1s;
+}
+.round:active { transform: scale(.92); }
+.round svg { width: 18px; height: 18px; }
+.title h1 { font-size: 26px; font-weight: 900; letter-spacing: .02em; line-height: 1.35; color: var(--page-ink); overflow-wrap: anywhere; }
+.title p { margin-top: 6px; font-size: 12.5px; color: var(--page-mute); }
+
+/* ---------- 歌词区：整列可上下滚，当前行自动滚到正中 ---------- */
+.stage { position: relative; flex: 1 1 auto; min-height: 220px; margin: 12px 0 108px; }
+.scroller {
+  position: absolute; inset: 0;
+  overflow-y: auto; overflow-x: hidden;
+  overscroll-behavior: contain;
+  overflow-anchor: none;  /* 行变大变小时浏览器别自己挪滚动位置（那样会被当成用户在滚） */
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(transparent, #000 36px, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(transparent, #000 36px, #000 calc(100% - 36px), transparent);
+}
+.scroller::-webkit-scrollbar { display: none; }
+.scroller > .pad { height: 50%; }  /* 第一行 / 最后一行也能滚到正中 */
+.col { padding: 0 32px; }
+
+.sec { margin: 40px auto 2px; text-align: center; font-size: 12px; font-weight: 800; letter-spacing: .14em; color: var(--page-mute); }
+.sec:first-child { margin-top: 0; }
+
+.line {
+  display: block; width: 100%; max-width: 1120px; margin: 12px auto;
+  padding: 2px 12px; border-radius: 14px;
+  text-align: center; text-wrap: balance; line-height: 1.5;
+  font-size: 22px; font-weight: 600; letter-spacing: .04em;
+  cursor: pointer; outline: none;
+}
+.line.past { font-size: 18px; letter-spacing: .06em; }
+.line.cur { margin: 44px auto; font-size: 46px; font-weight: 800; letter-spacing: .06em; }
+.line.next { font-size: 22px; letter-spacing: .04em; }
+@media (hover: hover) { .line:hover { background: var(--hover); } }
+.line:focus-visible { box-shadow: inset 0 0 0 2px var(--page-mute); }
+
+/* 拍团：同一拍起唱的字连在一起，拍团之间靠左右边距空开（不插空格）；窄屏只在拍团之间换行。英文一个词一团 */
+.bg { display: inline-block; white-space: nowrap; margin: 0 .3em; }
+.stage[data-lang="en"] .bg { margin: 0 .16em; }
+.stage[data-lang="en"] .line { letter-spacing: .01em; }
+.stage[data-lang="en"] .line.cur { font-size: 40px; letter-spacing: .01em; }
+
+.ch { position: relative; display: inline-block; color: var(--dim); }
+.ch[data-state="lit"] { color: var(--lit); }
+/* 正在唱的字：字形本身从左往右分两色（亮 | 暗），分界 = 已唱时间 ÷ 时长 */
+.ch[data-state="now"] {
+  color: transparent;
+  background-image: linear-gradient(90deg, var(--lit) 0 var(--fill, 0%), var(--dim) var(--fill, 0%) 100%);
+  -webkit-background-clip: text; background-clip: text;
+}
+
+/* 段首倒计时（5 4 3 2 1）：很大的半透明数字叠在歌词上，不占位、不挡点击 */
+.countdown {
+  position: absolute; inset: 0; z-index: 2;
+  display: flex; align-items: center; justify-content: center;
+  pointer-events: none; user-select: none; -webkit-user-select: none;
+  font-size: min(56vh, 420px); font-weight: 900; line-height: 1; font-variant-numeric: tabular-nums;
+  color: var(--count);
+}
+.countdown[hidden] { display: none; }
+
+.empty { padding: 40px 0; text-align: center; font-size: 15px; font-weight: 600; color: var(--page-mute); }
+
+/* ---------- 底部播放条：白底黑描边胶囊，只有播放键 + 歌名 + 进度 / 时间 ---------- */
+.dock-wrap {
+  position: fixed; z-index: 20; left: 0; right: 0;
+  bottom: 30px; bottom: calc(30px + env(safe-area-inset-bottom, 0px));
+  display: flex; justify-content: center; padding: 0 16px;
+  pointer-events: none;
+}
+.dock {
+  pointer-events: auto;
+  display: flex; align-items: center; gap: 14px;
+  width: min(640px, 100%); height: 68px; padding: 0 24px 0 11px;
+  background: var(--card); color: var(--ink);
+  border: 2px solid var(--ink); border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .08);
+}
+@media (prefers-color-scheme: dark) { .dock { box-shadow: 0 10px 34px rgba(0, 0, 0, .6); } }
+.play {
+  position: relative; flex: none;
+  width: 46px; height: 46px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--ink); color: #fff;
+  touch-action: manipulation; transition: transform .1s;
+}
+.play:active { transform: scale(.92); }
+.play svg { width: 20px; height: 20px; }
+.play:focus-visible { box-shadow: 0 0 0 3px var(--card), 0 0 0 5px var(--ink); outline: none; }
+/* 缓冲中：按钮外面转一圈 */
+.play.loading::after {
+  content: ""; position: absolute; inset: -5px; border-radius: 50%;
+  border: 2px solid transparent; border-top-color: var(--ink);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.song { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.song-h { display: flex; align-items: baseline; gap: 8px; min-width: 0; }
+.song-h b { min-width: 0; font-size: 14px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.song-h span { flex: none; font-size: 11.5px; color: var(--mute); white-space: nowrap; }
+.prog { display: flex; align-items: center; gap: 10px; font-size: 11px; color: var(--mute); font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+/* 进度条：24px 高的可点热区，中间 4px 细条；拖动中只预览，松手才跳 */
+.progress-bar {
+  position: relative; flex: 1 1 auto; min-width: 40px; height: 24px;
+  display: flex; align-items: center;
+  cursor: pointer; touch-action: none; outline: none;
+}
+.progress-track { position: relative; width: 100%; height: 4px; border-radius: 2px; background: var(--soft); }
+.progress-bar:focus-visible .progress-track { box-shadow: 0 0 0 2px var(--mute); }
+.progress-fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0%; border-radius: 2px; background: var(--ink); }
+.progress-fill::after {
+  content: ""; position: absolute; right: -6px; top: 50%;
+  width: 12px; height: 12px; margin-top: -6px; border-radius: 50%;
+  background: var(--ink); box-shadow: 0 0 0 2px var(--card);
+  opacity: 0; transition: opacity .2s;
+}
+.progress-bar:hover .progress-fill::after,
+.progress-bar:focus-visible .progress-fill::after,
+.progress-bar.dragging .progress-fill::after { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .play.loading::after { animation: none; }
+}
+
+/* ---------- 窄屏（手机竖屏） ---------- */
+@media (max-width: 600px) {
+  .top { padding: 16px 60px 0; min-height: 60px; }
+  .round { left: 16px; top: 14px; width: 36px; height: 36px; }
+  .round svg { width: 16px; height: 16px; }
+  .title h1 { font-size: 19px; line-height: 1.3; }
+  .title p { margin-top: 4px; font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .stage { margin: 8px 0 96px; }
+  .col { padding: 0 20px; }
+  .line { margin: 9px auto; padding: 2px 6px; }
+  .line.cur { margin: 30px auto; font-size: 30px; letter-spacing: .03em; }
+  .line.past { font-size: 14px; }
+  .line.next { font-size: 17px; }
+  .stage[data-lang="en"] .line.cur { font-size: 27px; letter-spacing: 0; }
+  .sec { margin-top: 30px; font-size: 11px; }
+  .countdown { font-size: min(44vh, 300px); }
+  .dock-wrap { bottom: 22px; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); padding: 0 12px; }
+  .dock { height: 64px; gap: 12px; padding: 0 18px 0 9px; }
+  .play { width: 42px; height: 42px; }
+  .song-h span { display: none; }
+}
+
+/* ---------- 很矮的屏幕（手机横屏）：顶栏、播放条收紧，把高度让给歌词 ---------- */
+@media (max-height: 500px) {
+  .top { padding-top: 10px; min-height: 0; }
+  .round { top: 10px; }
+  .title h1 { font-size: 18px; }
+  .title p { margin-top: 2px; }
+  .title p { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .stage { min-height: 160px; margin: 4px 0 82px; }
+  .line { margin: 6px auto; }
+  .line.cur { margin: 18px auto; font-size: 30px; }
+  .line.past { font-size: 14px; }
+  .line.next { font-size: 17px; }
+  .stage[data-lang="en"] .line.cur { font-size: 26px; }
+  .countdown { font-size: min(60vh, 220px); }
+  .dock-wrap { bottom: 10px; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .dock { height: 60px; }
+}

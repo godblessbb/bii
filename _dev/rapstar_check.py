@@ -1,5 +1,8 @@
 """datode.com/rapstar/ 播放页离线探针。
 
+（已被 rapstar/_check/check_lyric_pages.py 取代：2026-12 作品页改成逐字歌词 + 极简播放条后，后退 / 前进按钮和 .meta 都没有了，
+这份只对改版前的页面有效，留作 f4992dc 那次修复的记录。下面 A–E 各项在新检查里都有对应：A→B8，B→B5，C→B6，D→S / B7，E→S。）
+
 用法：/opt/Alphie/.venv/bin/python -I _dev/rapstar_check.py <仓库根> [--evidence <截图目录>]
 
 本地起一个静态服务器（支持 Range，跟 GitHub Pages 一样，Chromium 才能对 mp3 seek），用 Playwright（Chromium）打开 rapstar/ 下的真实页面、跑页面自己的 JS；

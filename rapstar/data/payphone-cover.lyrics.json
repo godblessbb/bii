@@ -1,0 +1,917 @@
+{
+ "version": 1,
+ "title": "Payphone (Wiz Khalifa Verse Cover)",
+ "lang": "en",
+ "lyrics_sources": [
+  "https://lrclib.net/api/search?artist_name=Maroon%205&track_name=Payphone (20 album entries, e.g. Overexposed (Deluxe Edition) id 4829459)",
+  "https://en.tab4u.com/lyrics/songs/6247_Maroon_5_and_WIZ_KHALIFA_-_Payphone.html",
+  "https://999thepoint.com/maroon-5-payphone-feat-wiz-khalifa-lyrics-and-video/"
+ ],
+ "timing": "faster_whisper (small) word timestamps on the released mp3, snapped to onsets, line starts corrected by hand against spectrograms",
+ "lines": [
+  {
+   "section": "Rap · Wiz Khalifa verse",
+   "words": [
+    {
+     "text": "Man,",
+     "start": 3.22,
+     "dur": 0.16
+    },
+    {
+     "text": "fuck",
+     "start": 3.48,
+     "dur": 0.18
+    },
+    {
+     "text": "that",
+     "start": 3.76,
+     "dur": 0.18
+    },
+    {
+     "text": "shit",
+     "start": 4.03,
+     "dur": 0.29
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "I'll",
+     "start": 4.56,
+     "dur": 0.138
+    },
+    {
+     "text": "be",
+     "start": 4.698,
+     "dur": 0.097
+    },
+    {
+     "text": "out",
+     "start": 4.795,
+     "dur": 0.15
+    },
+    {
+     "text": "spending",
+     "start": 4.945,
+     "dur": 0.39
+    },
+    {
+     "text": "all",
+     "start": 5.335,
+     "dur": 0.285
+    },
+    {
+     "text": "this",
+     "start": 5.644,
+     "dur": 0.076
+    },
+    {
+     "text": "money",
+     "start": 5.72,
+     "dur": 0.16
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "While",
+     "start": 5.88,
+     "dur": 0.19
+    },
+    {
+     "text": "you",
+     "start": 6.07,
+     "dur": 0.115
+    },
+    {
+     "text": "sitting",
+     "start": 6.245,
+     "dur": 0.206
+    },
+    {
+     "text": "'round",
+     "start": 6.451,
+     "dur": 0.229
+    },
+    {
+     "text": "wondering",
+     "start": 6.785,
+     "dur": 0.235
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Why",
+     "start": 7.02,
+     "dur": 0.34
+    },
+    {
+     "text": "it",
+     "start": 7.36,
+     "dur": 0.14
+    },
+    {
+     "text": "wasn't",
+     "start": 7.5,
+     "dur": 0.104
+    },
+    {
+     "text": "you",
+     "start": 7.604,
+     "dur": 0.236
+    },
+    {
+     "text": "who",
+     "start": 7.84,
+     "dur": 0.18
+    },
+    {
+     "text": "came",
+     "start": 8.059,
+     "dur": 0.081
+    },
+    {
+     "text": "up",
+     "start": 8.159,
+     "dur": 0.121
+    },
+    {
+     "text": "from",
+     "start": 8.309,
+     "dur": 0.091
+    },
+    {
+     "text": "nothing",
+     "start": 8.415,
+     "dur": 0.165
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Made",
+     "start": 8.93,
+     "dur": 0.17
+    },
+    {
+     "text": "it",
+     "start": 9.114,
+     "dur": 0.106
+    },
+    {
+     "text": "from",
+     "start": 9.235,
+     "dur": 0.105
+    },
+    {
+     "text": "the",
+     "start": 9.384,
+     "dur": 0.096
+    },
+    {
+     "text": "bottom",
+     "start": 9.505,
+     "dur": 0.175
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Now",
+     "start": 9.784,
+     "dur": 0.176
+    },
+    {
+     "text": "when",
+     "start": 9.96,
+     "dur": 0.06
+    },
+    {
+     "text": "you",
+     "start": 10.01,
+     "dur": 0.07
+    },
+    {
+     "text": "see",
+     "start": 10.08,
+     "dur": 0.175
+    },
+    {
+     "text": "me",
+     "start": 10.255,
+     "dur": 0.125
+    },
+    {
+     "text": "I'm",
+     "start": 10.38,
+     "dur": 0.18
+    },
+    {
+     "text": "stunning",
+     "start": 10.579,
+     "dur": 0.161
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "And",
+     "start": 11.12,
+     "dur": 0.18
+    },
+    {
+     "text": "all",
+     "start": 11.305,
+     "dur": 0.075
+    },
+    {
+     "text": "of",
+     "start": 11.38,
+     "dur": 0.18
+    },
+    {
+     "text": "my",
+     "start": 11.56,
+     "dur": 0.105
+    },
+    {
+     "text": "cars",
+     "start": 11.665,
+     "dur": 0.095
+    },
+    {
+     "text": "start",
+     "start": 11.76,
+     "dur": 0.18
+    },
+    {
+     "text": "with",
+     "start": 11.964,
+     "dur": 0.136
+    },
+    {
+     "text": "a",
+     "start": 12.1,
+     "dur": 0.14
+    },
+    {
+     "text": "push",
+     "start": 12.259,
+     "dur": 0.141
+    },
+    {
+     "text": "of",
+     "start": 12.4,
+     "dur": 0.1
+    },
+    {
+     "text": "a",
+     "start": 12.514,
+     "dur": 0.166
+    },
+    {
+     "text": "button",
+     "start": 12.68,
+     "dur": 0.28
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Telling",
+     "start": 13.3,
+     "dur": 0.28
+    },
+    {
+     "text": "me",
+     "start": 13.58,
+     "dur": 0.12
+    },
+    {
+     "text": "the",
+     "start": 14.0,
+     "dur": 0.22
+    },
+    {
+     "text": "chances",
+     "start": 14.22,
+     "dur": 0.26
+    },
+    {
+     "text": "I",
+     "start": 14.54,
+     "dur": 0.12
+    },
+    {
+     "text": "blew",
+     "start": 14.669,
+     "dur": 0.156
+    },
+    {
+     "text": "up",
+     "start": 14.829,
+     "dur": 0.078
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Or",
+     "start": 14.907,
+     "dur": 0.068
+    },
+    {
+     "text": "whatever",
+     "start": 14.975,
+     "dur": 0.305
+    },
+    {
+     "text": "you",
+     "start": 15.28,
+     "dur": 0.163
+    },
+    {
+     "text": "call",
+     "start": 15.443,
+     "dur": 0.165
+    },
+    {
+     "text": "it",
+     "start": 15.608,
+     "dur": 0.082
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Switched",
+     "start": 15.69,
+     "dur": 0.33
+    },
+    {
+     "text": "the",
+     "start": 16.02,
+     "dur": 0.07
+    },
+    {
+     "text": "number",
+     "start": 16.09,
+     "dur": 0.149
+    },
+    {
+     "text": "to",
+     "start": 16.239,
+     "dur": 0.161
+    },
+    {
+     "text": "my",
+     "start": 16.45,
+     "dur": 0.09
+    },
+    {
+     "text": "phone",
+     "start": 16.54,
+     "dur": 0.18
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "So",
+     "start": 16.805,
+     "dur": 0.06
+    },
+    {
+     "text": "you",
+     "start": 16.855,
+     "dur": 0.105
+    },
+    {
+     "text": "never",
+     "start": 17.0,
+     "dur": 0.134
+    },
+    {
+     "text": "could",
+     "start": 17.134,
+     "dur": 0.175
+    },
+    {
+     "text": "call",
+     "start": 17.309,
+     "dur": 0.27
+    },
+    {
+     "text": "it",
+     "start": 17.579,
+     "dur": 0.121
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Don't",
+     "start": 17.7,
+     "dur": 0.28
+    },
+    {
+     "text": "need",
+     "start": 17.98,
+     "dur": 0.1
+    },
+    {
+     "text": "my",
+     "start": 18.11,
+     "dur": 0.09
+    },
+    {
+     "text": "name",
+     "start": 18.244,
+     "dur": 0.176
+    },
+    {
+     "text": "on",
+     "start": 18.505,
+     "dur": 0.135
+    },
+    {
+     "text": "my",
+     "start": 18.64,
+     "dur": 0.06
+    },
+    {
+     "text": "show",
+     "start": 18.7,
+     "dur": 0.18
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "You",
+     "start": 18.88,
+     "dur": 0.14
+    },
+    {
+     "text": "can",
+     "start": 19.055,
+     "dur": 0.065
+    },
+    {
+     "text": "tell",
+     "start": 19.12,
+     "dur": 0.16
+    },
+    {
+     "text": "it",
+     "start": 19.329,
+     "dur": 0.06
+    },
+    {
+     "text": "I'm",
+     "start": 19.379,
+     "dur": 0.101
+    },
+    {
+     "text": "ballin'",
+     "start": 19.48,
+     "dur": 0.38
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Swish,",
+     "start": 20.204,
+     "dur": 0.376
+    },
+    {
+     "text": "what",
+     "start": 20.58,
+     "dur": 0.2
+    },
+    {
+     "text": "a",
+     "start": 20.78,
+     "dur": 0.16
+    },
+    {
+     "text": "shame",
+     "start": 20.98,
+     "dur": 0.14
+    },
+    {
+     "text": "could",
+     "start": 21.12,
+     "dur": 0.22
+    },
+    {
+     "text": "have",
+     "start": 21.399,
+     "dur": 0.101
+    },
+    {
+     "text": "got",
+     "start": 21.52,
+     "dur": 0.24
+    },
+    {
+     "text": "picked",
+     "start": 21.76,
+     "dur": 0.26
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Had",
+     "start": 22.26,
+     "dur": 0.2
+    },
+    {
+     "text": "a",
+     "start": 22.48,
+     "dur": 0.14
+    },
+    {
+     "text": "really",
+     "start": 22.62,
+     "dur": 0.119
+    },
+    {
+     "text": "good",
+     "start": 22.739,
+     "dur": 0.301
+    },
+    {
+     "text": "game",
+     "start": 23.04,
+     "dur": 0.3
+    },
+    {
+     "text": "but",
+     "start": 23.419,
+     "dur": 0.081
+    },
+    {
+     "text": "you",
+     "start": 23.5,
+     "dur": 0.16
+    },
+    {
+     "text": "missed",
+     "start": 23.7,
+     "dur": 0.14
+    },
+    {
+     "text": "your",
+     "start": 23.855,
+     "dur": 0.104
+    },
+    {
+     "text": "last",
+     "start": 23.959,
+     "dur": 0.161
+    },
+    {
+     "text": "shot",
+     "start": 24.12,
+     "dur": 0.28
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "So",
+     "start": 24.4,
+     "dur": 0.22
+    },
+    {
+     "text": "you",
+     "start": 24.62,
+     "dur": 0.12
+    },
+    {
+     "text": "talk",
+     "start": 24.765,
+     "dur": 0.095
+    },
+    {
+     "text": "about",
+     "start": 24.86,
+     "dur": 0.28
+    },
+    {
+     "text": "who",
+     "start": 25.14,
+     "dur": 0.18
+    },
+    {
+     "text": "you",
+     "start": 25.32,
+     "dur": 0.12
+    },
+    {
+     "text": "see",
+     "start": 25.44,
+     "dur": 0.115
+    },
+    {
+     "text": "at",
+     "start": 25.555,
+     "dur": 0.165
+    },
+    {
+     "text": "the",
+     "start": 25.72,
+     "dur": 0.1
+    },
+    {
+     "text": "top",
+     "start": 25.86,
+     "dur": 0.16
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Or",
+     "start": 26.285,
+     "dur": 0.115
+    },
+    {
+     "text": "what",
+     "start": 26.4,
+     "dur": 0.14
+    },
+    {
+     "text": "you",
+     "start": 26.57,
+     "dur": 0.07
+    },
+    {
+     "text": "could",
+     "start": 26.695,
+     "dur": 0.085
+    },
+    {
+     "text": "have",
+     "start": 26.814,
+     "dur": 0.146
+    },
+    {
+     "text": "saw",
+     "start": 26.97,
+     "dur": 0.13
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "But",
+     "start": 27.209,
+     "dur": 0.111
+    },
+    {
+     "text": "sad",
+     "start": 27.38,
+     "dur": 0.06
+    },
+    {
+     "text": "to",
+     "start": 27.43,
+     "dur": 0.13
+    },
+    {
+     "text": "say",
+     "start": 27.704,
+     "dur": 0.116
+    },
+    {
+     "text": "it's",
+     "start": 27.82,
+     "dur": 0.299
+    },
+    {
+     "text": "over",
+     "start": 28.119,
+     "dur": 0.3
+    },
+    {
+     "text": "for",
+     "start": 28.419,
+     "dur": 0.186
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Phantom",
+     "start": 28.605,
+     "dur": 0.549
+    },
+    {
+     "text": "pulled",
+     "start": 29.154,
+     "dur": 0.462
+    },
+    {
+     "text": "up",
+     "start": 29.616,
+     "dur": 0.104
+    },
+    {
+     "text": "valet",
+     "start": 29.72,
+     "dur": 0.42
+    },
+    {
+     "text": "open",
+     "start": 30.14,
+     "dur": 0.255
+    },
+    {
+     "text": "doors",
+     "start": 30.395,
+     "dur": 0.405
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Wiz",
+     "start": 31.02,
+     "dur": 0.16
+    },
+    {
+     "text": "like",
+     "start": 31.18,
+     "dur": 0.15
+    },
+    {
+     "text": "go",
+     "start": 31.33,
+     "dur": 0.21
+    },
+    {
+     "text": "away,",
+     "start": 31.64,
+     "dur": 0.235
+    },
+    {
+     "text": "got",
+     "start": 31.875,
+     "dur": 0.125
+    },
+    {
+     "text": "what",
+     "start": 32.174,
+     "dur": 0.06
+    },
+    {
+     "text": "you",
+     "start": 32.224,
+     "dur": 0.06
+    },
+    {
+     "text": "was",
+     "start": 32.274,
+     "dur": 0.135
+    },
+    {
+     "text": "looking",
+     "start": 32.409,
+     "dur": 0.185
+    },
+    {
+     "text": "for",
+     "start": 32.594,
+     "dur": 0.326
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "Now",
+     "start": 33.18,
+     "dur": 0.18
+    },
+    {
+     "text": "it's",
+     "start": 33.36,
+     "dur": 0.14
+    },
+    {
+     "text": "me",
+     "start": 33.549,
+     "dur": 0.091
+    },
+    {
+     "text": "who",
+     "start": 33.64,
+     "dur": 0.244
+    },
+    {
+     "text": "they",
+     "start": 33.884,
+     "dur": 0.06
+    },
+    {
+     "text": "want",
+     "start": 33.934,
+     "dur": 0.206
+    }
+   ]
+  },
+  {
+   "words": [
+    {
+     "text": "So",
+     "start": 34.14,
+     "dur": 0.109
+    },
+    {
+     "text": "you",
+     "start": 34.249,
+     "dur": 0.131
+    },
+    {
+     "text": "can",
+     "start": 34.404,
+     "dur": 0.076
+    },
+    {
+     "text": "go",
+     "start": 34.48,
+     "dur": 0.22
+    },
+    {
+     "text": "and",
+     "start": 34.7,
+     "dur": 0.06
+    },
+    {
+     "text": "take",
+     "start": 34.75,
+     "dur": 0.21
+    },
+    {
+     "text": "that",
+     "start": 35.009,
+     "dur": 0.115
+    },
+    {
+     "text": "little",
+     "start": 35.124,
+     "dur": 0.246
+    },
+    {
+     "text": "piece",
+     "start": 35.37,
+     "dur": 0.204
+    },
+    {
+     "text": "of",
+     "start": 35.574,
+     "dur": 0.082
+    },
+    {
+     "text": "shit",
+     "start": 35.699,
+     "dur": 0.121
+    },
+    {
+     "text": "with",
+     "start": 35.82,
+     "dur": 0.2
+    },
+    {
+     "text": "you",
+     "start": 36.079,
+     "dur": 0.181
+    }
+   ]
+  }
+ ]
+}
