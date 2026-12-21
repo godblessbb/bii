@@ -2,7 +2,7 @@
  "version": 1,
  "title": "关于小熊 × Say Yes",
  "lang": "zh",
- "timing": "AnyBeats grid from 关于小熊 × Say Yes · B3（95 BPM）: bpm 95, offsetMs 0, ticksPerBeat 48, one line per bar (bar n starts at (n-1)*4 beats)",
+ "timing": "AnyBeats grid from 关于小熊 × Say Yes · B3（95 BPM）: bpm 95, offsetMs 0, ticksPerBeat 48; word times are converted from the project grid (bar n starts at (n-1)*4 beats; sec = ((n-1)*192 + tick) / 48 * 60 / 95); lines are split by sentence (not by bar), a sentence that wraps on a 390px phone is split once more at its natural pause",
  "lines": [
   {
    "section": "Rap · 关于小熊",
@@ -54,7 +54,11 @@
      "start": 6.1579,
      "dur": 0.1579,
      "beat": 9
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "他",
      "start": 6.3158,
@@ -124,7 +128,11 @@
      "start": 8.4474,
      "dur": 0.2368,
      "beat": 13
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "应",
      "start": 8.6842,
@@ -160,7 +168,11 @@
      "start": 9.6316,
      "dur": 0.1579,
      "beat": 15
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "但",
      "start": 9.7895,
@@ -172,11 +184,7 @@
      "start": 9.9474,
      "dur": 0.1579,
      "beat": 15
-    }
-   ]
-  },
-  {
-   "words": [
+    },
     {
      "text": "他",
      "start": 10.1053,
@@ -206,7 +214,11 @@
      "start": 10.8947,
      "dur": 0.1579,
      "beat": 17
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "那",
      "start": 11.0526,
@@ -294,7 +306,11 @@
      "start": 13.5789,
      "dur": 0.1579,
      "beat": 21
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "用",
      "start": 13.7368,
@@ -330,17 +346,17 @@
      "start": 14.7632,
      "dur": 0.0789,
      "beat": 23
-    },
-    {
-     "text": "他",
-     "start": 14.9211,
-     "dur": 0.2368,
-     "beat": 23
     }
    ]
   },
   {
    "words": [
+    {
+     "text": "他",
+     "start": 14.9211,
+     "dur": 0.2368,
+     "beat": 23
+    },
     {
      "text": "们",
      "start": 15.1579,
@@ -376,7 +392,11 @@
      "start": 16.4211,
      "dur": 0.1579,
      "beat": 26
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "在",
      "start": 16.5789,
@@ -400,17 +420,17 @@
      "start": 17.0526,
      "dur": 0.0789,
      "beat": 27
-    },
-    {
-     "text": "身",
-     "start": 17.6053,
-     "dur": 0.0789,
-     "beat": 27
     }
    ]
   },
   {
    "words": [
+    {
+     "text": "身",
+     "start": 17.6053,
+     "dur": 0.0789,
+     "beat": 27
+    },
     {
      "text": "上",
      "start": 17.6842,
@@ -428,7 +448,11 @@
      "start": 18.0,
      "dur": 0.2368,
      "beat": 28
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "鲜",
      "start": 18.2368,
@@ -470,17 +494,17 @@
      "start": 19.6579,
      "dur": 0.3158,
      "beat": 31
-    },
-    {
-     "text": "那",
-     "start": 20.1316,
-     "dur": 0.2368,
-     "beat": 31
     }
    ]
   },
   {
    "words": [
+    {
+     "text": "那",
+     "start": 20.1316,
+     "dur": 0.2368,
+     "beat": 31
+    },
     {
      "text": "时",
      "start": 20.3684,
@@ -516,7 +540,11 @@
      "start": 21.1579,
      "dur": 0.2368,
      "beat": 33
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "还",
      "start": 21.3947,
@@ -592,7 +620,11 @@
      "start": 23.6842,
      "dur": 0.3158,
      "beat": 37
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "都",
      "start": 24.0,
@@ -622,17 +654,17 @@
      "start": 24.8684,
      "dur": 0.2368,
      "beat": 39
-    },
-    {
-     "text": "有",
-     "start": 25.1053,
-     "dur": 0.1579,
-     "beat": 39
     }
    ]
   },
   {
    "words": [
+    {
+     "text": "有",
+     "start": 25.1053,
+     "dur": 0.1579,
+     "beat": 39
+    },
     {
      "text": "他",
      "start": 25.2632,
@@ -668,7 +700,11 @@
      "start": 26.2105,
      "dur": 0.1579,
      "beat": 41
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "他",
      "start": 26.3684,
@@ -756,7 +792,11 @@
      "start": 29.1316,
      "dur": 0.2368,
      "beat": 46
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "男",
      "start": 29.3684,
@@ -832,7 +872,11 @@
      "start": 31.5789,
      "dur": 0.1579,
      "beat": 50
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "又",
      "start": 31.7368,
@@ -862,17 +906,17 @@
      "start": 32.3684,
      "dur": 0.3158,
      "beat": 51
-    },
-    {
-     "text": "他",
-     "start": 32.6842,
-     "dur": 0.1579,
-     "beat": 51
     }
    ]
   },
   {
    "words": [
+    {
+     "text": "他",
+     "start": 32.6842,
+     "dur": 0.1579,
+     "beat": 51
+    },
     {
      "text": "们",
      "start": 32.8421,
@@ -908,7 +952,11 @@
      "start": 33.8684,
      "dur": 0.1579,
      "beat": 53
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "发",
      "start": 34.0263,
@@ -990,7 +1038,11 @@
      "start": 36.6316,
      "dur": 0.2368,
      "beat": 58
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "有",
      "start": 37.1053,
@@ -1026,17 +1078,17 @@
      "start": 37.7368,
      "dur": 0.1579,
      "beat": 59
-    }
-   ]
-  },
-  {
-   "words": [
+    },
     {
      "text": "去",
      "start": 37.8947,
      "dur": 0.1579,
      "beat": 60
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "看",
      "start": 38.0526,
@@ -1072,7 +1124,11 @@
      "start": 39.1579,
      "dur": 0.1579,
      "beat": 62
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "看",
      "start": 39.3158,
@@ -1154,7 +1210,11 @@
      "start": 41.6842,
      "dur": 0.2368,
      "beat": 66
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "能",
      "start": 42.0,
@@ -1190,17 +1250,17 @@
      "start": 42.7895,
      "dur": 0.1579,
      "beat": 67
-    }
-   ]
-  },
-  {
-   "words": [
+    },
     {
      "text": "们",
      "start": 42.9474,
      "dur": 0.1579,
      "beat": 68
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "没",
      "start": 43.1053,
@@ -1224,7 +1284,11 @@
      "start": 43.5789,
      "dur": 0.4737,
      "beat": 69
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "不",
      "start": 44.0526,
@@ -1301,7 +1365,11 @@
      "start": 46.3421,
      "dur": 0.0789,
      "beat": 73
-    },
+    }
+   ]
+  },
+  {
+   "words": [
     {
      "text": "也",
      "start": 46.4211,

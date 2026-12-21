@@ -8,7 +8,7 @@ Playwright（Chromium）打开 rapstar/ 下的真实页面、跑页面自己的 
 
 S  静态：三张作品页都在、列表页链得过去；head 里 Google tag、OG / twitter 卡片、JSON-LD、favicon、允许缩放；
    返回曲目列表的链接；共用模板（assets/lyric-page.css / .js）+ 每首一份 data/<slug>.lyrics.json；
-   歌词 JSON 结构对、时间递增；小熊的歌词与 AnyBeats 工程逐字逐 tick 换算一致；Baby / Payphone 歌词与核对过的权威原文逐字一致；
+   歌词 JSON 结构对、时间递增；小熊的歌词与 AnyBeats 工程逐字逐 tick 换算一致、按句分行；Baby / Payphone 歌词与核对过的权威原文逐字一致；
    小熊页面 / 歌词 / 共用脚本里没有写死替身音频的时长。
 B  浏览器（桌面 1280×800、手机竖屏 390×844、手机横屏 844×390）：
    B1 歌词行数 = JSON 行数，段落名画出来了；播放条里只有一个按钮（播放）和一个进度条，页面上没有 BPM / 设备 / 循环 / 效果 / 录音 / 导出；
@@ -47,7 +47,28 @@ PLAY_PATH = 'M8 5v14l11-7z'
 GTAG = 'G-Y5CXD1W4K6'
 PROJECT_COPIES = [ROOT / 'evidence' / 'ct_9f1bcd23' / 'align' / 'xiaoxiong_sayyes.project.json',
                   Path('/root/alphie_followups/rapstar_inputs/xiaoxiong/xiaoxiong_sayyes.project.json')]
-FORBIDDEN_UI = ['BPM', 'bpm', '输入设备', '设备', '循环', '效果', '录音', '导出', 'Export', 'Record', 'Loop', 'Effects']
+# 小熊按句分行（推翻 ct_9f1bcd23 的一小节一行）；手机竖屏 390×844 下当前行（30px）折成两行的句子在自然停顿处再拆一次
+XIAOXIONG_LINES = [
+    '他是一只绒毛玩偶', '他是绿色的',
+    '样子是北极熊', '应该是怕热的',
+    '但是他是那年春',
+    '那男孩带着女孩在', '热闹的垦丁街',
+    '用飞镖射到的',
+    '他们合照了几张', '在星巴克',
+    '身上穿着', '鲜艳的扶桑花色',
+    '那时小熊的表情', '还有些生涩',
+    '从此他们的生活', '都有他跟着',
+    '有他跟着的时候', '他们大致都快乐',
+    '他睡女孩枕头旁', '男孩睡外侧',
+    '他是当他们吵架', '又和好的药',
+    '他们拿他逗对方', '发自内心的笑',
+    '他看着他们打闹', '有时被丢来丢去',
+    '看过他们打炮', '看过女孩抽搐',
+    '他有时夜晚祷告', '能一直跟着他们',
+    '没有忧虑', '不管哪里都去',
+    '关于小熊的事', '也关于你',
+]
+FORBIDDEN_UI =['BPM', 'bpm', '输入设备', '设备', '循环', '效果', '录音', '导出', 'Export', 'Record', 'Loop', 'Effects']
 
 # 核对过的权威原文（只收翻唱实际唱到的部分）；来源见 evidence/ct_9f1bcd23/report.md
 CANON = {
@@ -236,22 +257,26 @@ def static_checks() -> dict:
         tpb, bpm, off = p['ticksPerBeat'], p['bpm'], p['offsetMs']
         check((bpm, off, tpb) == (95, 0, 48), f'S 工程 bpm={bpm} offsetMs={off} ticksPerBeat={tpb}')
         bar_ticks = 4 * tpb
-        exp, g = [], 0
+        exp, exp_secs, g = [], {}, 0
         for sec in p['sections']:
-            first = True
             for b in sec['bars']:
                 ws = sorted((w for w in b['words'] if w.get('text')), key=lambda w: w['tick'])
                 if ws:
-                    exp.append({'section': sec['label'] if first else None,
-                                'words': [(w['text'], off / 1000 + (g * bar_ticks + w['tick']) / tpb * 60 / bpm, w['len'] / tpb * 60 / bpm) for w in ws]})
-                    first = False
+                    exp_secs.setdefault(sec['label'], len(exp))
+                exp += [(w['text'], off / 1000 + (g * bar_ticks + w['tick']) / tpb * 60 / bpm, w['len'] / tpb * 60 / bpm) for w in ws]
                 g += 1
         got = data['xiaoxiong-sayyes']['lines']
-        same = len(exp) == len(got) and all(
-            e['section'] == l.get('section') and len(e['words']) == len(l['words']) and all(
-                t == w['text'] and abs(st - w['start']) < 1e-3 and abs(du - w['dur']) < 1e-3 for (t, st, du), w in zip(e['words'], l['words']))
-            for e, l in zip(exp, got))
-        check(same, f'S 小熊歌词 = 工程换算（{len(exp)} 行，一小节一行；秒 = (小节序号 × 192 + tick) ÷ 48 × 60 ÷ 95）')
+        flat = [w for l in got for w in l['words']]
+        same = len(exp) == len(flat) and all(
+            t == w['text'] and abs(st - w['start']) < 1e-3 and abs(du - w['dur']) < 1e-3 for (t, st, du), w in zip(exp, flat))
+        check(same, f'S 小熊歌词逐字 = 工程换算（{len(flat)}/{len(exp)} 个字，按顺序摊平比 text / start / dur；秒 = (小节序号 × 192 + tick) ÷ 48 × 60 ÷ 95）')
+        texts = [line_text(l, 'zh') for l in got]
+        diff = [(i + 1, t, c) for i, (t, c) in enumerate(zip(texts, XIAOXIONG_LINES)) if t != c]
+        check(len(texts) == len(XIAOXIONG_LINES) and not diff, f'S 小熊按句分行（{len(texts)}/{len(XIAOXIONG_LINES)} 行{"，不一致：" + str(diff[:3]) if diff else ""}）')
+        starts = {sum(len(l['words']) for l in got[:i]): l.get('section') for i, l in enumerate(got)}
+        want_secs = {k: lab for lab, k in exp_secs.items()}
+        check(all(starts.get(k) == lab for k, lab in want_secs.items()) and all(s is None for k, s in starts.items() if k not in want_secs),
+              f'S 小熊段落名落在工程里各段第一个字所在的行（{ {lab: k + 1 for lab, k in exp_secs.items()} }，其余行不带段落名）')
         secs = [l.get('section') for l in got if l.get('section')]
         check(secs == ['Rap · 关于小熊', '淡出 · 女声'], f'S 小熊段落名 {secs}（预备 2 小节没有词，不出行）')
         check(abs(got[0]['words'][0]['start'] - 8 * 60 / 95) < 1e-3, f'S 小熊第一个字在第 3 小节起点 {got[0]["words"][0]["start"]:.3f}s（= 2 小节 × 4 拍 × 60/95）')
