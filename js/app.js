@@ -102,12 +102,11 @@
       dzh: '报三个字，按繁体笔画求一支签。', den: 'Name three characters, draw one of 215 verses.' }
   ];
 
+  // 曲目不在这里写：作品页进来时读 rapstar/index.html 里那行 const TRACKS = [...]（Rapstar 首页的清单），
+  // 每首的音频地址再从它自己那张作品页的 <audio src> 读。读到之前 tracks 是 null，见 loadRapstarTracks
   var RAPSTAR = {
     slug: 'rapstar', href: 'rapstar/',
-    tracks: [
-      { id: 'payphone', name: 'Payphone', sub: 'Wiz Khalifa verse cover', audio: 'rapstar/payphone-cover.mp3', page: 'rapstar/payphone-cover.html' },
-      { id: 'baby', name: 'Baby', sub: 'Cover', audio: 'rapstar/baby-cover11.mp3', page: 'rapstar/baby-cover.html' }
-    ]
+    tracks: null
   };
 
   var CATS = {
@@ -192,8 +191,9 @@
       worksFacts: [
         ['封面卡', '每首歌都有一张自己的封面卡，分享出去就是一张唱片。'],
         ['音频', '翻唱、混音都是自己做的，网页里直接播放。'],
-        ['歌词页', '每首一页，歌词随段落排好，配一张大封面。']
+        ['歌词页', '每首一页，歌词逐字点亮、跟着播放自动滚动。']
       ],
+      tracksError: '曲目没读出来',
       factsKicker: '它由三样东西组成',
       setlist: '曲目单 · 点歌名就能听',
       visualizer: '音频可视化',
@@ -280,8 +280,9 @@
       worksFacts: [
         ['Cover cards', 'Every song has its own cover card, so a shared link looks like a record sleeve.'],
         ['Audio', 'Covers and mixes made at home, playable right in the page.'],
-        ['Lyric pages', 'One page per song, lyrics set by verse beside a large cover.']
+        ['Lyric pages', 'One page per song, lyrics lighting up word by word and scrolling along as it plays.']
       ],
+      tracksError: 'Couldn\'t load the track list',
       factsKicker: 'It is made of three things',
       setlist: 'Setlist · tap a title to listen',
       visualizer: 'Audio visualizer',
@@ -532,21 +533,28 @@
   }
 
   /* ---------------- 视图：作品（Rapstar 专题） ---------------- */
-  function worksView() {
-    var s = S();
-    var tr = RAPSTAR.tracks.map(function (t, i) {
+  // 曲目单与大号歌名列表：清单到了才有（RAPSTAR.tracks），没到时 worksView 先留空，initWorks 读到后再填
+  function trackRows(s) {
+    return RAPSTAR.tracks.map(function (t, i) {
       return '<li class="track" data-track="' + i + '">' +
-        '<button class="track-play" type="button" data-play="' + i + '" aria-label="' + esc(s.play + ' ' + t.name) + '"><span class="ico-play" aria-hidden="true"></span></button>' +
+        '<button class="track-play" type="button" data-play="' + i + '" aria-label="' + esc(s.play + ' ' + t.name) + '"' + (t.audio ? '' : ' disabled') + '><span class="ico-play" aria-hidden="true"></span></button>' +
         '<span class="track-n">' + pad(i + 1) + '</span>' +
-        '<span class="track-t">' + esc(t.name) + '<small>' + esc(t.sub) + '</small></span>' +
+        '<span class="track-t">' + esc(t.name) + '<small>' + esc(t.artist) + '</small></span>' +
         '<a class="track-l" href="' + esc(C(t.page)) + '" target="_blank" rel="noopener">' + esc(s.lyrics) + ' ↗</a>' +
       '</li>';
     }).join('');
+  }
+  function setlistRows() {
+    return RAPSTAR.tracks.map(function (t, i) {
+      return '<li class="rv"><button type="button" class="big-track" data-play="' + i + '"' + (t.audio ? '' : ' disabled') + '><span class="bt-n">' + pad(i + 1) + '</span><span class="bt-t">' + esc(t.name) + '</span><span class="bt-s">' + esc(t.artist) + '</span></button></li>';
+    }).join('');
+  }
+  function worksView() {
+    var s = S();
+    var ready = !!RAPSTAR.tracks;
+    var first = ready ? RAPSTAR.tracks[0] : null;
     var facts = s.worksFacts.map(function (f, i) {
       return '<li class="rv"><span class="fact-n">' + pad(i + 1) + '</span><h3>' + esc(f[0]) + '</h3><p>' + esc(f[1]) + '</p></li>';
-    }).join('');
-    var marquee = RAPSTAR.tracks.map(function (t, i) {
-      return '<li class="rv"><button type="button" class="big-track" data-play="' + i + '"><span class="bt-n">' + pad(i + 1) + '</span><span class="bt-t">' + esc(t.name) + '</span><span class="bt-s">' + esc(t.sub) + '</span></button></li>';
     }).join('');
     return '<section class="stage">' +
         '<div class="stage-copy">' +
@@ -558,21 +566,62 @@
         '<div class="deck">' +
           '<div class="vis" data-vis>' +
             '<canvas class="vis-canvas" aria-label="' + esc(s.visualizer) + '" role="img"></canvas>' +
-            '<button class="disc" type="button" data-play="0" aria-label="' + esc(s.play + ' ' + RAPSTAR.tracks[0].name) + '">' +
+            '<button class="disc" type="button" data-play="0" aria-label="' + esc(first ? s.play + ' ' + first.name : s.play) + '"' + (first && first.audio ? '' : ' disabled') + '>' +
               '<span class="disc-label" aria-hidden="true">飽</span>' +
               '<span class="disc-ico ico-play" aria-hidden="true"></span>' +
             '</button>' +
           '</div>' +
           '<p class="now" data-now>' + esc(s.soundOff) + '</p>' +
-          '<ol class="tracks" aria-label="' + esc(s.tracks) + '">' + tr + '</ol>' +
+          '<ol class="tracks" aria-label="' + esc(s.tracks) + '"' + (ready ? '>' + trackRows(s) : ' aria-busy="true">') + '</ol>' +
         '</div>' +
       '</section>' +
       '<section class="facts">' +
         '<p class="kicker rv">' + esc(s.factsKicker) + '</p>' +
         '<ol class="fact-list">' + facts + '</ol>' +
       '</section>' +
-      '<section class="setlist"><p class="kicker rv">' + esc(s.setlist) + '</p><ol>' + marquee + '</ol></section>' +
+      '<section class="setlist"><p class="kicker rv">' + esc(s.setlist) + '</p><ol>' + (ready ? setlistRows() : '') + '</ol></section>' +
       '<section class="outro"><a class="outro-link" href="#/works/rapstar" data-refract><span data-refract-target>' + esc(s.enter) + '</span> <i aria-hidden="true">→</i></a></section>';
+  }
+
+  /* 曲目清单：rapstar/index.html 里那行 const TRACKS = [...]（Rapstar 发布脚本生成的一行 JSON，字段 id / name / artist / url），
+     音频地址取每首作品页 rapstar/<url> 里的 <audio src>（相对那张页面解析）。读到一次就记进 RAPSTAR.tracks，
+     路由来回切换不再请求；读失败不记，下次进作品页再试一次。某首页面读不到音频时 audio 为 null，那首不能播。 */
+  var rapstarPending = null;
+  function fetchText(url) {
+    return fetch(url, { cache: 'no-cache' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    });
+  }
+  function loadRapstarTracks() {
+    if (RAPSTAR.tracks) return Promise.resolve(RAPSTAR.tracks);
+    if (rapstarPending) return rapstarPending;
+    rapstarPending = fetchText(C(RAPSTAR.href + 'index.html')).then(function (html) {
+      var m = html.match(/^\s*const\s+TRACKS\s*=\s*(\[.*\])\s*;?\s*$/m);
+      if (!m) throw new Error('TRACKS not found');
+      var list = JSON.parse(m[1]);
+      if (!Array.isArray(list) || !list.length) throw new Error('TRACKS empty');
+      return Promise.all(list.map(function (t) {
+        if (!t || typeof t.name !== 'string' || typeof t.url !== 'string' || !t.url) throw new Error('bad track');
+        var page = RAPSTAR.href + t.url;
+        var pageUrl = new URL(C(page), location.href).href;
+        return fetchText(pageUrl).then(function (h) {
+          var a = new DOMParser().parseFromString(h, 'text/html').querySelector('audio[src]');
+          var src = a && a.getAttribute('src').trim();
+          return src ? new URL(src, pageUrl).href : null;
+        }).catch(function () { return null; }).then(function (audio) {
+          return { name: t.name, artist: t.artist == null ? '' : String(t.artist), page: page, audio: audio };
+        });
+      }));
+    }).then(function (tracks) {
+      RAPSTAR.tracks = tracks;
+      rapstarPending = null;
+      return tracks;
+    }, function (e) {
+      rapstarPending = null;
+      throw e;
+    });
+    return rapstarPending;
   }
 
   /* ---------------- Markdown ---------------- */
@@ -1673,13 +1722,16 @@
 
     function setUi() {
       var s = S();
+      var list = RAPSTAR.tracks || [];
       Array.prototype.forEach.call(view.querySelectorAll('[data-play]'), function (b) {
         var i = +b.getAttribute('data-play');
-        var on = i === playing || (b.classList.contains('disc') && playing >= 0);
+        var disc = b.classList.contains('disc');
+        var on = i === playing || (disc && playing >= 0);
+        var t = list[disc && playing >= 0 ? playing : i];
         b.classList.toggle('is-playing', on);
-        var name = RAPSTAR.tracks[b.classList.contains('disc') && playing >= 0 ? playing : i].name;
-        b.setAttribute('aria-label', (on ? s.pause : s.play) + ' ' + name);
+        b.setAttribute('aria-label', (on ? s.pause : s.play) + (t ? ' ' + t.name : ''));
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.disabled = !on && !(t && t.audio);   // 清单没到、或这首作品页里读不到音频：不能点
       });
       Array.prototype.forEach.call(view.querySelectorAll('[data-track]'), function (li) {
         li.classList.toggle('is-on', +li.getAttribute('data-track') === playing);
@@ -1689,8 +1741,9 @@
     }
 
     function play(i) {
-      var tr = RAPSTAR.tracks[i];
+      var tr = (RAPSTAR.tracks || [])[i];
       if (playing === i) { stopAudio(); setUi(); return; }
+      if (!tr || !tr.audio) return;
       if (!audio) {
         audio = new Audio();
         audio.preload = 'none';
@@ -1710,7 +1763,7 @@
         }
         if (actx && actx.state === 'suspended') actx.resume();
       } catch (e) { analyser = null; }
-      audio.src = C(tr.audio);
+      audio.src = tr.audio;
       playing = i;
       var p = audio.play();
       if (p && p.catch) p.catch(function () { stopAudio(); setUi(); });
@@ -1725,6 +1778,33 @@
       if (b.classList.contains('disc') && playing >= 0) i = playing;
       play(i);
     }
+    // 清单第一次到达时把曲目填进骨架；之后再进作品页 worksView 直接带着曲目渲染，这里什么都不做。
+    // 播放走 view 上那一个委托监听，填曲目不另外绑事件；离开作品页后清单才到，就不再动页面
+    var alive = true;
+    var trackList = view.querySelector('.tracks');
+    function fillTracks() {
+      var s = S();
+      trackList.innerHTML = trackRows(s);
+      trackList.removeAttribute('aria-busy');
+      var setlist = view.querySelector('.setlist ol');
+      setlist.innerHTML = setlistRows();
+      Array.prototype.forEach.call(setlist.querySelectorAll('.rv'), function (el) {
+        if (io && !reduced()) io.observe(el); else el.classList.add('in');
+      });
+      setUi();
+    }
+    function tracksFailed() {
+      var s = S();
+      trackList.innerHTML = '<li class="track"><span aria-hidden="true"></span><span class="track-n" aria-hidden="true">—</span>' +
+        '<span class="track-t" role="status">' + esc(s.tracksError) + '</span>' +
+        '<a class="track-l" href="#/works/rapstar">' + esc(s.enter) + ' →</a></li>';
+      trackList.removeAttribute('aria-busy');
+      view.querySelector('.setlist').hidden = true;
+    }
+    if (!RAPSTAR.tracks) {
+      loadRapstarTracks().then(function () { if (alive) fillTracks(); }, function () { if (alive) tracksFailed(); });
+    }
+
     view.addEventListener('click', onClick);
     var onVis = function () { kick(); };
     document.addEventListener('visibilitychange', onVis);
@@ -1734,6 +1814,7 @@
     kick();
     worksStop = kick;
     cleanups.push(function () {
+      alive = false;
       view.removeEventListener('click', onClick);
       document.removeEventListener('visibilitychange', onVis);
       window.removeEventListener('resize', size);
