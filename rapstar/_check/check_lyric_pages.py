@@ -39,6 +39,7 @@ ROOT = Path(__file__).resolve().parents[2]
 RAP = ROOT / 'rapstar'
 SITE = 'https://datode.com/rapstar/'
 SONGS = {
+    'yequ-remix': dict(title='夜曲 × 玫瑰花的葬礼 × 短发女孩', audio='yequ-remix.mp3', lang='zh'),
     'xiaoxiong-sayyes': dict(title='关于小熊 × Say Yes', audio='xiaoxiong-sayyes.mp3', lang='zh'),
     'payphone-cover': dict(title='Payphone (Wiz Khalifa Verse Cover)', audio='payphone-cover.mp3', lang='en'),
     'baby-cover': dict(title='Baby Cover', audio='baby-cover11.mp3', lang='en'),
