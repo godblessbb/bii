@@ -45,7 +45,7 @@ SONGS = {
     'baby-cover': dict(title='Baby Cover', audio='baby-cover11.mp3', lang='en'),
 }
 PLAY_PATH = 'M8 5v14l11-7z'
-GTAG = 'G-Y5CXD1W4K6'
+GTAG = 'G-7DEXQT23DE'
 PROJECT_COPIES = [ROOT / 'evidence' / 'ct_9f1bcd23' / 'align' / 'xiaoxiong_sayyes.project.json',
                   Path('/root/alphie_followups/rapstar_inputs/xiaoxiong/xiaoxiong_sayyes.project.json')]
 # 小熊按句分行（推翻 ct_9f1bcd23 的一小节一行）；手机竖屏 390×844 下当前行（30px）折成两行的句子在自然停顿处再拆一次
